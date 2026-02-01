@@ -1,0 +1,27 @@
+{
+  "name": "effect-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "bun run agent.ts",
+    "start:refactored": "bun run src/main.ts",
+    "start:node": "npx tsx agent.ts",
+    "start:refactored:node": "npx tsx src/main.ts",
+    "test": "bun test",
+    "test:watch": "bun test --watch",
+    "typecheck": "bun tsc --noEmit"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^3.0.35",
+    "@ai-sdk/openai": "^3.0.25",
+    "ai": "^6.0.67",
+    "effect": "^3.12.0",
+    "zod": "4.3.6"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0"
+  }
+}
